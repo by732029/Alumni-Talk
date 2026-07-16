@@ -1,0 +1,75 @@
+.post-card {
+  background: var(--paper-0);
+  border: 1px solid var(--paper-200);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-5);
+  margin-bottom: var(--space-4);
+}
+
+.post-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.post-card__avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-seal);
+  background: var(--ink-800);
+  color: var(--paper-0);
+  font-family: var(--font-display);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.post-card__author {
+  font-size: 13.5px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--ink-900);
+}
+
+.post-card__date {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-400);
+  margin: 0;
+}
+
+.post-card__body {
+  display: block;
+}
+
+.post-card__title {
+  font-size: 19px;
+  margin-bottom: var(--space-2);
+}
+
+.post-card__description {
+  font-size: 14px;
+  color: var(--ink-600);
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.post-card__footer {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--paper-100);
+}
+
+.post-card__comments {
+  font-size: 12.5px;
+  font-family: var(--font-mono);
+  color: var(--teal-700);
+}

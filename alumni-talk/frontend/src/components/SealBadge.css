@@ -1,0 +1,50 @@
+.seal-badge {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.seal-badge__ring {
+  border-radius: var(--radius-seal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--brass-500);
+  box-shadow: inset 0 0 0 3px var(--paper-0), inset 0 0 0 4px var(--brass-300);
+  background: var(--brass-100);
+}
+
+.seal-badge--alumni .seal-badge__ring {
+  border-color: var(--brass-500);
+  background: var(--brass-100);
+}
+
+.seal-badge--student .seal-badge__ring {
+  border-color: var(--teal-500);
+  background: var(--teal-100);
+  box-shadow: inset 0 0 0 3px var(--paper-0), inset 0 0 0 4px var(--teal-100);
+}
+
+.seal-badge__initial {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.seal-badge__year {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--ink-400);
+  letter-spacing: 0.02em;
+}
+
+/* sizes */
+.seal-badge--sm .seal-badge__ring { width: 32px; height: 32px; }
+.seal-badge--sm .seal-badge__initial { font-size: 12px; }
+
+.seal-badge--md .seal-badge__ring { width: 48px; height: 48px; }
+.seal-badge--md .seal-badge__initial { font-size: 17px; }
+
+.seal-badge--lg .seal-badge__ring { width: 72px; height: 72px; }
+.seal-badge--lg .seal-badge__initial { font-size: 26px; }
