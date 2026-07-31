@@ -41,8 +41,9 @@ Relational schema across four core entities, modeled with Hibernate/JPA:
 
 ## 📷 Screenshots
 
-> _Add 2–3 screenshots here: login page, feed/dashboard, and a post/comment view._
-> `![Dashboard](screenshots/dashboard.png)`
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
 
 ## ⚙️ Getting Started
 
